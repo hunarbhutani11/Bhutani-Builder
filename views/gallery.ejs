@@ -1,0 +1,168 @@
+<%- include('partials/header') %>
+
+<!-- Page Header -->
+<section class="hero-wrapper" style="height: 50vh; min-height: 400px; background-image: url('https://images.unsplash.com/photo-1549517045-bc93de0ce7f5?q=80&w=2071&auto=format&fit=crop');">
+    <div class="hero-overlay" style="background: rgba(10,10,10,0.8);"></div>
+    <div class="container position-relative z-1 text-white text-center mt-5">
+        <h1 class="display-4 fw-bold mb-3" data-aos="fade-down">Project <span class="text-gold">Gallery</span></h1>
+        <p class="lead text-muted-light mx-auto" style="max-width: 600px;" data-aos="fade-up">A visual journey through our finest construction and renovation projects.</p>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <!-- Category Filters -->
+        <div class="text-center mb-5" data-aos="fade-up">
+            <div class="btn-group" role="group" aria-label="Gallery Filters">
+                <button type="button" class="btn btn-outline-dark py-2 px-4 rounded-pill me-2 active hover-scale">All Projects</button>
+            </div>
+            <p class="mt-4 text-muted">Click on any image to expand.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Item 1 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" data-bs-title="Luxury Villa - Exterior">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" alt="Luxury Villa">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Luxury Villa</h5>
+                        <p class="text-gold mb-0">House Construction</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1541123437800-1413157719f2?q=80&w=2070&auto=format&fit=crop" data-bs-title="Modern Kitchen Renovation">
+                    <img src="https://images.unsplash.com/photo-1541123437800-1413157719f2?q=80&w=2070&auto=format&fit=crop" alt="Kitchen Renovation">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Modern Kitchen</h5>
+                        <p class="text-gold mb-0">Home Renovation</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" data-bs-title="Corporate Tech Office">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" alt="Commercial Building">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Tech Office</h5>
+                        <p class="text-gold mb-0">Commercial Construction</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop" data-bs-title="Suburban Estate">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop" alt="Suburban Estate">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Suburban Estate</h5>
+                        <p class="text-gold mb-0">House Construction</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="500">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1504307651254-35680f356f27?q=80&w=2012&auto=format&fit=crop" data-bs-title="New Floor Addition">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356f27?q=80&w=2012&auto=format&fit=crop" alt="Floor Addition">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Floor Addition</h5>
+                        <p class="text-gold mb-0">Floor Construction</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="600">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" data-bs-title="Premium Interior Finishes">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" alt="Premium Interior">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Premium Finishes</h5>
+                        <p class="text-gold mb-0">Interior Work</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Item 7 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="700">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop" data-bs-title="Site Foundation Work">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop" alt="Foundation Work">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Site Preparation</h5>
+                        <p class="text-gold mb-0">Floor Construction</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="800">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1600607687980-df8d93f65679?q=80&w=2070&auto=format&fit=crop" data-bs-title="Luxury Bathroom Remodel">
+                    <img src="https://images.unsplash.com/photo-1600607687980-df8d93f65679?q=80&w=2070&auto=format&fit=crop" alt="Bathroom Remodel">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Luxury Bathroom</h5>
+                        <p class="text-gold mb-0">Home Renovation</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="900">
+                <div class="gallery-item shadow-sm" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=2070&auto=format&fit=crop" data-bs-title="Contemporary Architecture">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=2070&auto=format&fit=crop" alt="Contemporary House">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                        <h5>Contemporary Design</h5>
+                        <p class="text-gold mb-0">House Construction</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Image Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-transparent border-0">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="modal-title text-white fw-bold" id="imageModalTitle" style="text-shadow: 1px 1px 5px rgba(0,0,0,0.8);">Project View</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center pt-2">
+                <img src="" id="modalImage" class="img-fluid rounded-4 shadow-lg" alt="Full screen image">
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var imageModal = document.getElementById('imageModal');
+        imageModal.addEventListener('show.bs.modal', function (event) {
+            var button = event.relatedTarget;
+            var imageUrl = button.getAttribute('data-bs-image');
+            var title = button.getAttribute('data-bs-title');
+            
+            var modalImage = imageModal.querySelector('#modalImage');
+            var modalTitle = imageModal.querySelector('#imageModalTitle');
+            
+            modalImage.src = imageUrl;
+            modalTitle.textContent = title;
+        });
+    });
+</script>
+
+<%- include('partials/footer') %>
